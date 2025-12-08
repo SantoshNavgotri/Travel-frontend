@@ -29,7 +29,7 @@ const Dashboard = () => {
 
   const fetchCards = async () => {
     try {
-      const response = await axios.get('http://localhost:1234/getproduct');
+      const response = await axios.get('https://travel-backend-pk8k.onrender.com/getproduct');
       setCards(response.data);
     } catch (error) {
       console.error('Error fetching cards:', error);
@@ -38,7 +38,7 @@ const Dashboard = () => {
 
   const fetchBookings = async () => {
     try {
-      const response = await axios.get('http://localhost:1234/getbookings');
+      const response = await axios.get('https://travel-backend-pk8k.onrender.com/getbookings');
       setBookings(response.data);
     } catch (error) {
       console.error('Error fetching bookings:', error);
@@ -52,7 +52,7 @@ const Dashboard = () => {
   const handleAddCard = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:1234/addproduct', newCard);
+      await axios.post('https://travel-backend-pk8k.onrender.com/addproduct', newCard);
       fetchCards();
       setNewCard({ name: '', img: '', price: '', location: '', time: '', stop: '' });
     } catch (error) {
@@ -62,7 +62,7 @@ const Dashboard = () => {
 
   const handleDeleteCard = async (id) => {
     try {
-      await axios.delete(`http://localhost:1234/deleteproduct/${id}`);
+      await axios.delete(`https://travel-backend-pk8k.onrender.com/deleteproduct/${id}`);
       fetchCards();
     } catch (error) {
       console.error('Error deleting card:', error);

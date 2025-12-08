@@ -10,7 +10,7 @@ const CardDetail = () => {
   useEffect(() => {
     const fetchCardData = async () => {
       try {
-        const response = await axios.get(`http://localhost:1234/getproduct/${id}`);
+        const response = await axios.get(`https://travel-backend-pk8k.onrender.com/getproduct/${id}`);
         setCard(response.data);
       } catch (error) {
         console.error('Error fetching card data:', error);

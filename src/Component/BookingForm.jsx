@@ -61,7 +61,7 @@ const BookingForm = () => {
         selectedVehicle: selected,
       };
 
-      const response = await axios.post("http://localhost:1234/book", payload);
+      const response = await axios.post("https://travel-backend-pk8k.onrender.com/book", payload);
       console.log("Booking Saved:", response.data);
 
       setSavedBooking(payload); // SAVE FOR SUCCESS SCREEN
