@@ -1,0 +1,175 @@
+/* ----------------- MAIN CONTAINER ----------------- */
+.booking-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f5f5f5;
+  box-sizing: border-box;
+}
+
+/* ----------------- VEHICLE CARD GRID ----------------- */
+.vehicle-card-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.vehicle-card {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.vehicle-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.vehicle-img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+}
+
+/* ----------------- SELECTED AREA ----------------- */
+.selected-area {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px; /* Gap between card and form */
+  margin-top: 10px; /* Small top spacing */
+  box-sizing: border-box;
+}
+
+/* ----------------- SELECTED CARD ----------------- */
+.selected-card {
+  width: 45%;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.selected-card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+/* ----------------- BOOKING FORM ----------------- */
+.booking-form1{
+  width: 45%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+ margin-top: 1px;
+  display: flex;
+  flex-direction: column; /* Everything in column */
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.booking-form1 h2 {
+  text-align: center;
+  font-size: 22px;
+  margin: 0 0 10px 0; /* No extra margin */
+}
+
+/* Form Grid - inputs stacked */
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  /* Minimal gap */
+}
+
+/* Inputs */
+.booking-form1 input {
+  width: 93%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  outline: none;
+  
+}
+
+.booking-form1 input:focus {
+  border-color: #007bff;
+}
+
+/* Submit Button */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px; /* small space from inputs */
+}
+
+.btn-submit:hover {
+  background-color: #0056c7;
+}
+/* ================================
+   SUCCESS SCREEN
+=================================*/
+
+.booking-success {
+  width: 380px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Green Check Icon */
+.success-icon {
+  font-size: 65px;
+  color: #28a745;
+  margin-bottom: 10px;
+}
+
+.success-card-details {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f6f6f6;
+  text-align: left;
+}
+
+.success-card-details h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  text-align: center;
+}
+
+.success-card-details p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
